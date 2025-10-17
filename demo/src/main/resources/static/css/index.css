@@ -1,0 +1,14 @@
+/* Estilo para números menores de 50 */
+.numero-menor-50 {
+    color: darkgreen;
+    background-color: lightgreen;
+    padding: 2px 4px;
+    border-radius: 3px;
+}
+
+.numero-mayor-50{
+    color:darkred;
+    background-color: lightpink;
+    padding: 2px 4px;
+    border-radius: 3px;
+}
